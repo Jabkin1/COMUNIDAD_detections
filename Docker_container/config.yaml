@@ -1,0 +1,13 @@
+model:
+  weights: weights/best.pt
+  device: cuda
+  conf_threshold: 0.35
+
+tiling:
+  tile_size: 640
+
+filters:
+  min_object_size_px: 20
+
+database:
+  url: placeholder
